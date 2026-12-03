@@ -25,4 +25,5 @@
 - pkg:deb/debian/libtritonus-jni@20070428-15?arch=i386
 - pkg:deb/debian/libtritonus-jni@20070428-15?arch=loong64
 - pkg:deb/debian/libtritonus-jni@20070428-15?arch=ppc64el
+- pkg:deb/debian/libtritonus-jni@20070428-15?arch=riscv64
 - pkg:deb/debian/libtritonus-jni@20070428-15?arch=s390x
