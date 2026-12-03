@@ -15,6 +15,13 @@
 - pkg:deb/debian/libghc-th-reify-many-prof@0.1.10-3?arch=ppc64el
 - pkg:deb/debian/libghc-th-reify-many-prof@0.1.10-3?arch=riscv64
 - pkg:deb/debian/libghc-th-reify-many-prof@0.1.10-3?arch=s390x
+- pkg:deb/debian/libghc-th-reify-many-prof@0.1.10-4%2Bb3?arch=amd64
+- pkg:deb/debian/libghc-th-reify-many-prof@0.1.10-4%2Bb3?arch=arm64
+- pkg:deb/debian/libghc-th-reify-many-prof@0.1.10-4%2Bb3?arch=armhf
+- pkg:deb/debian/libghc-th-reify-many-prof@0.1.10-4%2Bb3?arch=i386
+- pkg:deb/debian/libghc-th-reify-many-prof@0.1.10-4%2Bb3?arch=loong64
+- pkg:deb/debian/libghc-th-reify-many-prof@0.1.10-4%2Bb3?arch=ppc64el
+- pkg:deb/debian/libghc-th-reify-many-prof@0.1.10-4%2Bb3?arch=s390x
 - pkg:deb/debian/libghc-th-reify-many-prof@0.1.9-2%2Bb2?arch=amd64
 - pkg:deb/debian/libghc-th-reify-many-prof@0.1.9-2%2Bb2?arch=arm64
 - pkg:deb/debian/libghc-th-reify-many-prof@0.1.9-2%2Bb2?arch=armhf
