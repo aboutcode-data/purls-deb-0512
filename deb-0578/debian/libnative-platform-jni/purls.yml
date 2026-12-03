@@ -23,3 +23,4 @@
 - pkg:deb/debian/libnative-platform-jni@0.14-7?arch=ppc64el
 - pkg:deb/debian/libnative-platform-jni@0.14-7?arch=riscv64
 - pkg:deb/debian/libnative-platform-jni@0.14-7?arch=s390x
+- pkg:deb/debian/libnative-platform-jni@0.21-1?arch=riscv64

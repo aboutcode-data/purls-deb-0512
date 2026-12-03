@@ -43,3 +43,4 @@
 - pkg:deb/debian/liblouis20@3.36.0-1~bpo13%2B1?arch=i386
 - pkg:deb/debian/liblouis20@3.36.0-1~bpo13%2B1?arch=ppc64el
 - pkg:deb/debian/liblouis20@3.36.0-1~bpo13%2B1?arch=s390x
+- pkg:deb/debian/liblouis20@3.40.0-1?arch=riscv64
