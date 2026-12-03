@@ -42,3 +42,4 @@
 - pkg:deb/debian/gedit@51.0-2?arch=ppc64el
 - pkg:deb/debian/gedit@51.0-2?arch=riscv64
 - pkg:deb/debian/gedit@51.0-2?arch=s390x
+- pkg:deb/debian/gedit@51.1-1?arch=riscv64
