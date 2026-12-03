@@ -21,3 +21,4 @@
 - pkg:deb/debian/libgphobos5@14.4.0-6?arch=i386
 - pkg:deb/debian/libgphobos5@14.4.0-6?arch=loong64
 - pkg:deb/debian/libgphobos5@14.4.0-6?arch=ppc64el
+- pkg:deb/debian/libgphobos5@14.4.0-6?arch=s390x
