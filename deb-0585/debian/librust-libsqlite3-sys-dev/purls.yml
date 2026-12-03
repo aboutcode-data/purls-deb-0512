@@ -22,3 +22,4 @@
 - pkg:deb/debian/librust-libsqlite3-sys-dev@0.26.0-2?arch=ppc64el
 - pkg:deb/debian/librust-libsqlite3-sys-dev@0.26.0-2?arch=riscv64
 - pkg:deb/debian/librust-libsqlite3-sys-dev@0.26.0-2?arch=s390x
+- pkg:deb/debian/librust-libsqlite3-sys-dev@0.40.0%2Bds-2?arch=riscv64

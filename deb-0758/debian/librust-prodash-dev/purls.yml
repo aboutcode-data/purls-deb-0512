@@ -21,3 +21,4 @@
 - pkg:deb/debian/librust-prodash-dev@31.0.1-1?arch=ppc64el
 - pkg:deb/debian/librust-prodash-dev@31.0.1-1?arch=riscv64
 - pkg:deb/debian/librust-prodash-dev@31.0.1-1?arch=s390x
+- pkg:deb/debian/librust-prodash-dev@31.0.1-2?arch=riscv64
