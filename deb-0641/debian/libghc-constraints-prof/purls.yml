@@ -24,3 +24,4 @@
 - pkg:deb/debian/libghc-constraints-prof@0.14.4-1?arch=armhf
 - pkg:deb/debian/libghc-constraints-prof@0.14.4-1?arch=loong64
 - pkg:deb/debian/libghc-constraints-prof@0.14.4-1?arch=ppc64el
+- pkg:deb/debian/libghc-constraints-prof@0.14.4-1?arch=riscv64
