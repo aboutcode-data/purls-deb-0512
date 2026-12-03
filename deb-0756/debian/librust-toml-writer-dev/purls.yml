@@ -5,3 +5,4 @@
 - pkg:deb/debian/librust-toml-writer-dev@1.0.3-1?arch=ppc64el
 - pkg:deb/debian/librust-toml-writer-dev@1.0.3-1?arch=riscv64
 - pkg:deb/debian/librust-toml-writer-dev@1.0.3-1?arch=s390x
+- pkg:deb/debian/librust-toml-writer-dev@1.2.0-1?arch=riscv64

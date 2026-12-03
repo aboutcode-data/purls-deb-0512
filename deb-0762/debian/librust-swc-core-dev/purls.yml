@@ -3,3 +3,4 @@
 - pkg:deb/debian/librust-swc-core-dev@48.0.4~ds-1?arch=all
 - pkg:deb/debian/librust-swc-core-dev@56.0.0%2B56.0.0%2Bds-1?arch=all
 - pkg:deb/debian/librust-swc-core-dev@57.0.0%2B57.0.0%2Bds-1?arch=all
+- pkg:deb/debian/librust-swc-core-dev@77.1.2%2B77.1.2%2Bds-5?arch=all

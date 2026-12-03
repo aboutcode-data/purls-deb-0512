@@ -31,4 +31,5 @@
 - pkg:deb/debian/samba-vfs-ceph@4.25.2%2Bdfsg-1?arch=amd64
 - pkg:deb/debian/samba-vfs-ceph@4.25.2%2Bdfsg-1?arch=arm64
 - pkg:deb/debian/samba-vfs-ceph@4.25.2%2Bdfsg-1?arch=ppc64el
+- pkg:deb/debian/samba-vfs-ceph@4.25.2%2Bdfsg-1?arch=riscv64
 - pkg:deb/debian/samba-vfs-ceph@4.25.2%2Bdfsg-1?arch=s390x
