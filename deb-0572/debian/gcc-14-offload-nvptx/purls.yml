@@ -7,3 +7,4 @@
 - pkg:deb/debian/gcc-14-offload-nvptx@14.4.0-4?arch=ppc64el
 - pkg:deb/debian/gcc-14-offload-nvptx@14.4.0-6?arch=amd64
 - pkg:deb/debian/gcc-14-offload-nvptx@14.4.0-6?arch=arm64
+- pkg:deb/debian/gcc-14-offload-nvptx@14.4.0-6?arch=ppc64el
