@@ -31,3 +31,10 @@
 - pkg:deb/debian/dracut-test@113-2?arch=amd64
 - pkg:deb/debian/dracut-test@113-2?arch=ppc64el
 - pkg:deb/debian/dracut-test@113-2?arch=riscv64
+- pkg:deb/debian/dracut-test@113-4?arch=riscv64
+- pkg:deb/debian/dracut-test@113-5?arch=amd64
+- pkg:deb/debian/dracut-test@113-5?arch=arm64
+- pkg:deb/debian/dracut-test@113-5?arch=loong64
+- pkg:deb/debian/dracut-test@113-5?arch=ppc64el
+- pkg:deb/debian/dracut-test@113-5?arch=riscv64
+- pkg:deb/debian/dracut-test@113-5?arch=s390x
