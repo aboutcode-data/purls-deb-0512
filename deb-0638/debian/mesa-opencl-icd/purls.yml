@@ -78,3 +78,9 @@
 - pkg:deb/debian/mesa-opencl-icd@26.2.6-1?arch=i386
 - pkg:deb/debian/mesa-opencl-icd@26.2.6-1?arch=loong64
 - pkg:deb/debian/mesa-opencl-icd@26.2.6-1?arch=ppc64el
+- pkg:deb/debian/mesa-opencl-icd@26.2.8-2?arch=amd64
+- pkg:deb/debian/mesa-opencl-icd@26.2.8-2?arch=arm64
+- pkg:deb/debian/mesa-opencl-icd@26.2.8-2?arch=armhf
+- pkg:deb/debian/mesa-opencl-icd@26.2.8-2?arch=i386
+- pkg:deb/debian/mesa-opencl-icd@26.2.8-2?arch=loong64
+- pkg:deb/debian/mesa-opencl-icd@26.2.8-2?arch=ppc64el
