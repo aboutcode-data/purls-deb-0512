@@ -2,3 +2,4 @@
 - pkg:deb/debian/cmocka-doc@1.1.5-2?arch=all
 - pkg:deb/debian/cmocka-doc@1.1.7-3?arch=all
 - pkg:deb/debian/cmocka-doc@1.1.8-1?arch=all
+- pkg:deb/debian/cmocka-doc@2.0.4-1?arch=all
