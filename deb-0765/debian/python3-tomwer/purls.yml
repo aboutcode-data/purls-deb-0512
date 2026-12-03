@@ -1,1 +1,2 @@
 - pkg:deb/debian/python3-tomwer@1.4.8-1?arch=all
+- pkg:deb/debian/python3-tomwer@2.1.11-1?arch=all

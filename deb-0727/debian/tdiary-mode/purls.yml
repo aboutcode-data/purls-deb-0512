@@ -4,3 +4,4 @@
 - pkg:deb/debian/tdiary-mode@5.4.0-1?arch=all
 - pkg:deb/debian/tdiary-mode@5.6.0-2?arch=all
 - pkg:deb/debian/tdiary-mode@5.6.1-1?arch=all
+- pkg:deb/debian/tdiary-mode@5.7.0-1?arch=all
