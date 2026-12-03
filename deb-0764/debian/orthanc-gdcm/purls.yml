@@ -29,3 +29,11 @@
 - pkg:deb/debian/orthanc-gdcm@1.8%2Bdfsg-2?arch=loong64
 - pkg:deb/debian/orthanc-gdcm@1.8%2Bdfsg-3%2Bb2?arch=loong64
 - pkg:deb/debian/orthanc-gdcm@1.8%2Bdfsg-3%2Bb3?arch=riscv64
+- pkg:deb/debian/orthanc-gdcm@1.8%2Bdfsg-3%2Bb4?arch=amd64
+- pkg:deb/debian/orthanc-gdcm@1.8%2Bdfsg-3%2Bb4?arch=arm64
+- pkg:deb/debian/orthanc-gdcm@1.8%2Bdfsg-3%2Bb4?arch=armhf
+- pkg:deb/debian/orthanc-gdcm@1.8%2Bdfsg-3%2Bb4?arch=i386
+- pkg:deb/debian/orthanc-gdcm@1.8%2Bdfsg-3%2Bb4?arch=loong64
+- pkg:deb/debian/orthanc-gdcm@1.8%2Bdfsg-3%2Bb4?arch=ppc64el
+- pkg:deb/debian/orthanc-gdcm@1.8%2Bdfsg-3%2Bb4?arch=riscv64
+- pkg:deb/debian/orthanc-gdcm@1.8%2Bdfsg-3%2Bb4?arch=s390x
