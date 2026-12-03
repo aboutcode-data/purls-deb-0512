@@ -7,3 +7,4 @@
 - pkg:deb/debian/freedombox-doc-es@26.14?arch=all
 - pkg:deb/debian/freedombox-doc-es@26.14~bpo13%2B1?arch=all
 - pkg:deb/debian/freedombox-doc-es@26.15?arch=all
+- pkg:deb/debian/freedombox-doc-es@26.16?arch=all
