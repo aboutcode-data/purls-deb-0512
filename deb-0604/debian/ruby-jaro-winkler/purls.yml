@@ -27,3 +27,4 @@
 - pkg:deb/debian/ruby-jaro-winkler@1.7.0-1?arch=ppc64el
 - pkg:deb/debian/ruby-jaro-winkler@1.7.0-1?arch=riscv64
 - pkg:deb/debian/ruby-jaro-winkler@1.7.0-1?arch=s390x
+- pkg:deb/debian/ruby-jaro-winkler@1.7.1-1?arch=riscv64
