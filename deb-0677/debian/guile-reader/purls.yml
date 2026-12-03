@@ -6,3 +6,4 @@
 - pkg:deb/debian/guile-reader@0.6.3%2B20240808-1?arch=ppc64el
 - pkg:deb/debian/guile-reader@0.6.3%2B20240808-1?arch=riscv64
 - pkg:deb/debian/guile-reader@0.6.3%2B20240808-1?arch=s390x
+- pkg:deb/debian/guile-reader@0.6.3%2B20240808-2?arch=riscv64
