@@ -1,0 +1,2 @@
+- pkg:deb/debian/cuttlefish-user@1.57.15%2Bdfsg.1-2?arch=amd64
+- pkg:deb/debian/cuttlefish-user@1.57.15%2Bdfsg.1-2?arch=arm64
