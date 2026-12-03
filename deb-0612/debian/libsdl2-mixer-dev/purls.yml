@@ -26,3 +26,6 @@
 - pkg:deb/debian/libsdl2-mixer-dev@2.8.1%2Bdfsg-4?arch=ppc64el
 - pkg:deb/debian/libsdl2-mixer-dev@2.8.1%2Bdfsg-4?arch=riscv64
 - pkg:deb/debian/libsdl2-mixer-dev@2.8.1%2Bdfsg-4?arch=s390x
+- pkg:deb/debian/libsdl2-mixer-dev@2.8.2%2Bdfsg-2?arch=amd64
+- pkg:deb/debian/libsdl2-mixer-dev@2.8.2%2Bdfsg-2?arch=arm64
+- pkg:deb/debian/libsdl2-mixer-dev@2.8.2%2Bdfsg-2?arch=armhf
