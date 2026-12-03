@@ -26,3 +26,10 @@
 - pkg:deb/debian/inkscape@1.4.2-3?arch=ppc64el
 - pkg:deb/debian/inkscape@1.4.2-3?arch=riscv64
 - pkg:deb/debian/inkscape@1.4.2-3?arch=s390x
+- pkg:deb/debian/inkscape@1.4.3-2%2Bb3?arch=amd64
+- pkg:deb/debian/inkscape@1.4.3-2%2Bb3?arch=arm64
+- pkg:deb/debian/inkscape@1.4.3-2%2Bb3?arch=armhf
+- pkg:deb/debian/inkscape@1.4.3-2%2Bb3?arch=i386
+- pkg:deb/debian/inkscape@1.4.3-2%2Bb3?arch=loong64
+- pkg:deb/debian/inkscape@1.4.3-2%2Bb3?arch=ppc64el
+- pkg:deb/debian/inkscape@1.4.3-2%2Bb3?arch=s390x
