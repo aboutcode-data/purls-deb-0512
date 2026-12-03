@@ -15,6 +15,7 @@
 - pkg:deb/debian/libghc-lucid-dev@2.11.20230408-2?arch=ppc64el
 - pkg:deb/debian/libghc-lucid-dev@2.11.20230408-2?arch=riscv64
 - pkg:deb/debian/libghc-lucid-dev@2.11.20230408-2?arch=s390x
+- pkg:deb/debian/libghc-lucid-dev@2.11.20260427-1?arch=riscv64
 - pkg:deb/debian/libghc-lucid-dev@2.9.12-1%2Bb1?arch=amd64
 - pkg:deb/debian/libghc-lucid-dev@2.9.12-1%2Bb1?arch=arm64
 - pkg:deb/debian/libghc-lucid-dev@2.9.12-1%2Bb1?arch=armhf
