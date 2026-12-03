@@ -58,3 +58,5 @@
 - pkg:deb/debian/profanity-light@0.19.0-1~bpo13%2B1?arch=ppc64el
 - pkg:deb/debian/profanity-light@0.19.0-1~bpo13%2B1?arch=s390x
 - pkg:deb/debian/profanity-light@0.20.0-2?arch=riscv64
+- pkg:deb/debian/profanity-light@0.20.0-3~bpo13%2B1?arch=amd64
+- pkg:deb/debian/profanity-light@0.20.0-3~bpo13%2B1?arch=i386
