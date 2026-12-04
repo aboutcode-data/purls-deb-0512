@@ -1,4 +1,5 @@
 - pkg:deb/debian/librust-cargo-dev@0.100.0-1?arch=riscv64
+- pkg:deb/debian/librust-cargo-dev@0.100.0-2?arch=riscv64
 - pkg:deb/debian/librust-cargo-dev@0.43.1-4?arch=amd64
 - pkg:deb/debian/librust-cargo-dev@0.43.1-4?arch=arm64
 - pkg:deb/debian/librust-cargo-dev@0.43.1-4?arch=armhf

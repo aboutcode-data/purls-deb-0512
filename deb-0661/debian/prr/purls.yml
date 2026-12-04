@@ -13,3 +13,4 @@
 - pkg:deb/debian/prr@0.20.0-2%2Bb1?arch=ppc64el
 - pkg:deb/debian/prr@0.20.0-2%2Bb1?arch=s390x
 - pkg:deb/debian/prr@0.20.0-2?arch=riscv64
+- pkg:deb/debian/prr@0.21.0-2%2Bb3?arch=riscv64
