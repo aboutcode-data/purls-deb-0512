@@ -4,6 +4,7 @@
 - pkg:deb/debian/prometheus-tplink-plug-exporter@0.2.0%2Bgit20200622.cc4a731-2%2Bb6?arch=i386
 - pkg:deb/debian/prometheus-tplink-plug-exporter@0.5.0-1%2Bb12?arch=riscv64
 - pkg:deb/debian/prometheus-tplink-plug-exporter@0.5.0-1%2Bb13?arch=riscv64
+- pkg:deb/debian/prometheus-tplink-plug-exporter@0.5.0-1%2Bb15?arch=riscv64
 - pkg:deb/debian/prometheus-tplink-plug-exporter@0.5.0-1%2Bb16?arch=amd64
 - pkg:deb/debian/prometheus-tplink-plug-exporter@0.5.0-1%2Bb16?arch=arm64
 - pkg:deb/debian/prometheus-tplink-plug-exporter@0.5.0-1%2Bb16?arch=armel

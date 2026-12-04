@@ -26,3 +26,4 @@
 - pkg:deb/debian/prometheus-mongodb-exporter@1.0.0%2Bgit20180522.e755a44-5%2Bb4?arch=ppc64el
 - pkg:deb/debian/prometheus-mongodb-exporter@1.0.0%2Bgit20180522.e755a44-5%2Bb4?arch=riscv64
 - pkg:deb/debian/prometheus-mongodb-exporter@1.0.0%2Bgit20180522.e755a44-5%2Bb4?arch=s390x
+- pkg:deb/debian/prometheus-mongodb-exporter@1.0.0%2Bgit20180522.e755a44-5%2Bb6?arch=riscv64

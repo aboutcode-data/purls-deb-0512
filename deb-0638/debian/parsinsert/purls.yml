@@ -23,3 +23,8 @@
 - pkg:deb/debian/parsinsert@1.04-16?arch=ppc64el
 - pkg:deb/debian/parsinsert@1.04-16?arch=riscv64
 - pkg:deb/debian/parsinsert@1.04-16?arch=s390x
+- pkg:deb/debian/parsinsert@1.04-18?arch=amd64
+- pkg:deb/debian/parsinsert@1.04-18?arch=i386
+- pkg:deb/debian/parsinsert@1.04-18?arch=loong64
+- pkg:deb/debian/parsinsert@1.04-18?arch=ppc64el
+- pkg:deb/debian/parsinsert@1.04-18?arch=s390x
