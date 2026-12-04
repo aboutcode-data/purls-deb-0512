@@ -4,6 +4,7 @@
 - pkg:deb/debian/textql@2.0.3-3%2Bb16?arch=i386
 - pkg:deb/debian/textql@2.0.3-5%2Bb13?arch=riscv64
 - pkg:deb/debian/textql@2.0.3-5%2Bb14?arch=riscv64
+- pkg:deb/debian/textql@2.0.3-5%2Bb16?arch=riscv64
 - pkg:deb/debian/textql@2.0.3-5%2Bb17?arch=amd64
 - pkg:deb/debian/textql@2.0.3-5%2Bb17?arch=arm64
 - pkg:deb/debian/textql@2.0.3-5%2Bb17?arch=armel

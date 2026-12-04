@@ -9,6 +9,7 @@
 - pkg:deb/debian/websocketd@0.4.1-1%2Bb11?arch=s390x
 - pkg:deb/debian/websocketd@0.4.1-1%2Bb13?arch=riscv64
 - pkg:deb/debian/websocketd@0.4.1-1%2Bb14?arch=riscv64
+- pkg:deb/debian/websocketd@0.4.1-1%2Bb16?arch=riscv64
 - pkg:deb/debian/websocketd@0.4.1-1%2Bb23?arch=amd64
 - pkg:deb/debian/websocketd@0.4.1-1%2Bb23?arch=arm64
 - pkg:deb/debian/websocketd@0.4.1-1%2Bb23?arch=armel
