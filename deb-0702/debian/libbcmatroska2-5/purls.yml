@@ -22,3 +22,4 @@
 - pkg:deb/debian/libbcmatroska2-5@5.3.101-2?arch=ppc64el
 - pkg:deb/debian/libbcmatroska2-5@5.3.101-2?arch=riscv64
 - pkg:deb/debian/libbcmatroska2-5@5.3.101-2?arch=s390x
+- pkg:deb/debian/libbcmatroska2-5@5.4.126-2%2Bb1?arch=riscv64
