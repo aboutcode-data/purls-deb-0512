@@ -22,3 +22,4 @@
 - pkg:deb/debian/nextcloud-spreed-signaling-proxy@2.0.2-2%2Bb1?arch=ppc64el
 - pkg:deb/debian/nextcloud-spreed-signaling-proxy@2.0.2-2%2Bb1?arch=riscv64
 - pkg:deb/debian/nextcloud-spreed-signaling-proxy@2.0.2-2%2Bb1?arch=s390x
+- pkg:deb/debian/nextcloud-spreed-signaling-proxy@2.0.2-2%2Bb3?arch=riscv64
