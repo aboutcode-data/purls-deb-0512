@@ -10,3 +10,5 @@
 - pkg:deb/debian/its-playback-time@0.2017-08-30.3c40fd3-1?arch=mipsel
 - pkg:deb/debian/its-playback-time@0.2017-08-30.3c40fd3-1?arch=ppc64el
 - pkg:deb/debian/its-playback-time@0.2017-08-30.3c40fd3-1?arch=s390x
+- pkg:deb/debian/its-playback-time@0.2026-12-03.cdc0540-1?arch=i386
+- pkg:deb/debian/its-playback-time@0.2026-12-03.cdc0540-1?arch=ppc64el

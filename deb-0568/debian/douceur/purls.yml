@@ -22,3 +22,6 @@
 - pkg:deb/debian/douceur@0.2.0-3%2Bb6?arch=mipsel
 - pkg:deb/debian/douceur@0.2.0-3%2Bb6?arch=ppc64el
 - pkg:deb/debian/douceur@0.2.0-3%2Bb6?arch=s390x
+- pkg:deb/debian/douceur@0.2.0-4?arch=amd64
+- pkg:deb/debian/douceur@0.2.0-4?arch=i386
+- pkg:deb/debian/douceur@0.2.0-4?arch=ppc64el
