@@ -30,3 +30,4 @@
 - pkg:deb/debian/libgo24@15.3.0-5?arch=i386
 - pkg:deb/debian/libgo24@15.3.0-5?arch=ppc64el
 - pkg:deb/debian/libgo24@15.3.0-5?arch=s390x
+- pkg:deb/debian/libgo24@15.3.0-8?arch=ppc64el
