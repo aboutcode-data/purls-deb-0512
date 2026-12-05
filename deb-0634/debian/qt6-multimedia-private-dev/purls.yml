@@ -1,0 +1,6 @@
+- pkg:deb/debian/qt6-multimedia-private-dev@6.11.2-4?arch=amd64
+- pkg:deb/debian/qt6-multimedia-private-dev@6.11.2-4?arch=arm64
+- pkg:deb/debian/qt6-multimedia-private-dev@6.11.2-4?arch=armhf
+- pkg:deb/debian/qt6-multimedia-private-dev@6.11.2-4?arch=i386
+- pkg:deb/debian/qt6-multimedia-private-dev@6.11.2-4?arch=loong64
+- pkg:deb/debian/qt6-multimedia-private-dev@6.11.2-4?arch=s390x
