@@ -22,3 +22,4 @@
 - pkg:deb/debian/passt@0.0~git20250919.623dbf6-1?arch=ppc64el
 - pkg:deb/debian/passt@0.0~git20250919.623dbf6-1?arch=riscv64
 - pkg:deb/debian/passt@0.0~git20250919.623dbf6-1?arch=s390x
+- pkg:deb/debian/passt@0.0~git20261204.a39d958-1?arch=s390x

@@ -21,3 +21,4 @@
 - pkg:deb/debian/libllhttp-dev@9.4.4%2B~cs12.11.9-2?arch=ppc64el
 - pkg:deb/debian/libllhttp-dev@9.4.4%2B~cs12.11.9-2?arch=riscv64
 - pkg:deb/debian/libllhttp-dev@9.4.4%2B~cs12.11.9-2?arch=s390x
+- pkg:deb/debian/libllhttp-dev@9.5.0%2B~cs12.11.9-1?arch=i386
