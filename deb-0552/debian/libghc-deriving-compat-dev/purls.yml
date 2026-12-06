@@ -29,3 +29,6 @@
 - pkg:deb/debian/libghc-deriving-compat-dev@0.6.8-1?arch=amd64
 - pkg:deb/debian/libghc-deriving-compat-dev@0.6.8-1?arch=arm64
 - pkg:deb/debian/libghc-deriving-compat-dev@0.6.8-1?arch=armhf
+- pkg:deb/debian/libghc-deriving-compat-dev@0.6.8-1?arch=i386
+- pkg:deb/debian/libghc-deriving-compat-dev@0.6.8-1?arch=loong64
+- pkg:deb/debian/libghc-deriving-compat-dev@0.6.8-1?arch=ppc64el
