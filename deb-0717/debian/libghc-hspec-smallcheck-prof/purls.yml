@@ -21,3 +21,8 @@
 - pkg:deb/debian/libghc-hspec-smallcheck-prof@0.5.3-2?arch=s390x
 - pkg:deb/debian/libghc-hspec-smallcheck-prof@0.5.3-3%2Bb4?arch=amd64
 - pkg:deb/debian/libghc-hspec-smallcheck-prof@0.5.3-3%2Bb4?arch=arm64
+- pkg:deb/debian/libghc-hspec-smallcheck-prof@0.5.3-3%2Bb4?arch=armhf
+- pkg:deb/debian/libghc-hspec-smallcheck-prof@0.5.3-3%2Bb4?arch=i386
+- pkg:deb/debian/libghc-hspec-smallcheck-prof@0.5.3-3%2Bb4?arch=loong64
+- pkg:deb/debian/libghc-hspec-smallcheck-prof@0.5.3-3%2Bb4?arch=ppc64el
+- pkg:deb/debian/libghc-hspec-smallcheck-prof@0.5.3-3%2Bb4?arch=s390x
