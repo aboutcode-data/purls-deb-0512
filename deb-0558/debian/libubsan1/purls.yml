@@ -74,3 +74,4 @@
 - pkg:deb/debian/libubsan1@16.2.0-8?arch=loong64
 - pkg:deb/debian/libubsan1@17-20261203-1?arch=loong64
 - pkg:deb/debian/libubsan1@17-20261203-1?arch=s390x
+- pkg:deb/debian/libubsan1@17-20261206-1?arch=ppc64el

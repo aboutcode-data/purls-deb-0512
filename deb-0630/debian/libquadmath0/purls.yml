@@ -28,3 +28,4 @@
 - pkg:deb/debian/libquadmath0@16.2.0-4?arch=i386
 - pkg:deb/debian/libquadmath0@16.2.0-4?arch=ppc64el
 - pkg:deb/debian/libquadmath0@16.2.0-7?arch=ppc64el
+- pkg:deb/debian/libquadmath0@17-20261206-1?arch=ppc64el
