@@ -19,4 +19,5 @@
 - pkg:deb/debian/libghc-parsers-dev@0.12.11-3?arch=ppc64el
 - pkg:deb/debian/libghc-parsers-dev@0.12.11-3?arch=riscv64
 - pkg:deb/debian/libghc-parsers-dev@0.12.11-3?arch=s390x
+- pkg:deb/debian/libghc-parsers-dev@0.12.12-1%2Bb4?arch=i386
 - pkg:deb/debian/libghc-parsers-dev@0.12.12-1?arch=loong64
