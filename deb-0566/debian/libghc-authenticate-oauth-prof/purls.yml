@@ -19,4 +19,9 @@
 - pkg:deb/debian/libghc-authenticate-oauth-prof@1.7-3%2Bb1?arch=riscv64
 - pkg:deb/debian/libghc-authenticate-oauth-prof@1.7-3%2Bb1?arch=s390x
 - pkg:deb/debian/libghc-authenticate-oauth-prof@1.7-3%2Bb2?arch=i386
+- pkg:deb/debian/libghc-authenticate-oauth-prof@1.7-4%2Bb3?arch=armhf
+- pkg:deb/debian/libghc-authenticate-oauth-prof@1.7-4%2Bb4?arch=amd64
+- pkg:deb/debian/libghc-authenticate-oauth-prof@1.7-4%2Bb4?arch=arm64
+- pkg:deb/debian/libghc-authenticate-oauth-prof@1.7-4%2Bb4?arch=i386
+- pkg:deb/debian/libghc-authenticate-oauth-prof@1.7-4%2Bb4?arch=s390x
 - pkg:deb/debian/libghc-authenticate-oauth-prof@1.7-4?arch=loong64
