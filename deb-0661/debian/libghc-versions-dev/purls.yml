@@ -16,3 +16,6 @@
 - pkg:deb/debian/libghc-versions-dev@6.0.7-2?arch=riscv64
 - pkg:deb/debian/libghc-versions-dev@6.0.7-2?arch=s390x
 - pkg:deb/debian/libghc-versions-dev@6.0.8-1?arch=loong64
+- pkg:deb/debian/libghc-versions-dev@6.0.9-1?arch=amd64
+- pkg:deb/debian/libghc-versions-dev@6.0.9-1?arch=arm64
+- pkg:deb/debian/libghc-versions-dev@6.0.9-1?arch=armhf
