@@ -3,3 +3,4 @@
 - pkg:deb/debian/icinga2-doc@2.14.6-1?arch=all
 - pkg:deb/debian/icinga2-doc@2.15.1-1?arch=all
 - pkg:deb/debian/icinga2-doc@2.16.6-1?arch=all
+- pkg:deb/debian/icinga2-doc@2.16.7-1?arch=all

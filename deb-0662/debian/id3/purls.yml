@@ -26,3 +26,4 @@
 - pkg:deb/debian/id3@1.1.3-1?arch=loong64
 - pkg:deb/debian/id3@1.1.3-1?arch=ppc64el
 - pkg:deb/debian/id3@1.1.3-1?arch=s390x
+- pkg:deb/debian/id3@1.1.4-1?arch=riscv64
