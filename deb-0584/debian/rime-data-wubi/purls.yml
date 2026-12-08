@@ -15,3 +15,4 @@
 - pkg:deb/debian/rime-data-wubi@0.0~git20231025.152a0d3-1?arch=i386
 - pkg:deb/debian/rime-data-wubi@0.0~git20231025.152a0d3-1?arch=ppc64el
 - pkg:deb/debian/rime-data-wubi@0.0~git20231025.152a0d3-1?arch=s390x
+- pkg:deb/debian/rime-data-wubi@0.0~git20231025.152a0d3-3?arch=riscv64
