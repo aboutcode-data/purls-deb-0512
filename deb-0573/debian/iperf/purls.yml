@@ -20,3 +20,4 @@
 - pkg:deb/debian/iperf@2.2.1%2Bdfsg-1?arch=riscv64
 - pkg:deb/debian/iperf@2.2.1%2Bdfsg-1?arch=s390x
 - pkg:deb/debian/iperf@2.2.1%2Bdfsg-4?arch=s390x
+- pkg:deb/debian/iperf@2.2.2%2Bdfsg2-10?arch=all

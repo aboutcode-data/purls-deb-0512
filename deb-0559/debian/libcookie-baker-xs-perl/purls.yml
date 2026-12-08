@@ -19,3 +19,4 @@
 - pkg:deb/debian/libcookie-baker-xs-perl@0.12-1%2Bb4?arch=i386
 - pkg:deb/debian/libcookie-baker-xs-perl@0.12-1%2Bb4?arch=ppc64el
 - pkg:deb/debian/libcookie-baker-xs-perl@0.12-1%2Bb4?arch=s390x
+- pkg:deb/debian/libcookie-baker-xs-perl@0.14-1?arch=riscv64
