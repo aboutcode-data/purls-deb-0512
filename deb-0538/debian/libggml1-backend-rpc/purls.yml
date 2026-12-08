@@ -7,3 +7,4 @@
 - pkg:deb/debian/libggml1-backend-rpc@1.1.1-2?arch=amd64
 - pkg:deb/debian/libggml1-backend-rpc@1.1.1-2?arch=ppc64el
 - pkg:deb/debian/libggml1-backend-rpc@1.1.1-3~bpo13%2B1?arch=s390x
+- pkg:deb/debian/libggml1-backend-rpc@1.2.0-2~exp1?arch=s390x

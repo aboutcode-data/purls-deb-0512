@@ -33,4 +33,5 @@
 - pkg:deb/debian/fcitx5-rime@5.1.12-2?arch=ppc64el
 - pkg:deb/debian/fcitx5-rime@5.1.12-2?arch=riscv64
 - pkg:deb/debian/fcitx5-rime@5.1.12-2?arch=s390x
+- pkg:deb/debian/fcitx5-rime@5.1.17-1?arch=riscv64
 - pkg:deb/debian/fcitx5-rime@5.1.17-1?arch=s390x
