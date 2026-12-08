@@ -20,7 +20,9 @@
 - pkg:deb/debian/libghc-lifted-async-dev@0.10.2.6-1?arch=riscv64
 - pkg:deb/debian/libghc-lifted-async-dev@0.10.2.6-1?arch=s390x
 - pkg:deb/debian/libghc-lifted-async-dev@0.10.2.7-1%2Bb3?arch=s390x
+- pkg:deb/debian/libghc-lifted-async-dev@0.10.2.7-1%2Bb4?arch=amd64
 - pkg:deb/debian/libghc-lifted-async-dev@0.10.2.7-1%2Bb4?arch=arm64
 - pkg:deb/debian/libghc-lifted-async-dev@0.10.2.7-1%2Bb4?arch=armhf
+- pkg:deb/debian/libghc-lifted-async-dev@0.10.2.7-1%2Bb4?arch=i386
 - pkg:deb/debian/libghc-lifted-async-dev@0.10.2.7-1%2Bb4?arch=s390x
 - pkg:deb/debian/libghc-lifted-async-dev@0.10.2.7-1?arch=loong64
