@@ -21,4 +21,5 @@
 - pkg:deb/debian/libghc-yi-keymap-vim-prof@0.19.0-4?arch=s390x
 - pkg:deb/debian/libghc-yi-keymap-vim-prof@0.19.0-5%2Bb3?arch=amd64
 - pkg:deb/debian/libghc-yi-keymap-vim-prof@0.19.0-5%2Bb3?arch=i386
+- pkg:deb/debian/libghc-yi-keymap-vim-prof@0.19.0-5%2Bb3?arch=s390x
 - pkg:deb/debian/libghc-yi-keymap-vim-prof@0.19.0-5?arch=loong64

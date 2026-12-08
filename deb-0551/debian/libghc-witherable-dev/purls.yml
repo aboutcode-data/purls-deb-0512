@@ -16,4 +16,6 @@
 - pkg:deb/debian/libghc-witherable-dev@0.4.2-4?arch=riscv64
 - pkg:deb/debian/libghc-witherable-dev@0.4.2-4?arch=s390x
 - pkg:deb/debian/libghc-witherable-dev@0.5-1%2Bb2?arch=i386
+- pkg:deb/debian/libghc-witherable-dev@0.5-1%2Bb3?arch=arm64
+- pkg:deb/debian/libghc-witherable-dev@0.5-1%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-witherable-dev@0.5-1?arch=loong64
