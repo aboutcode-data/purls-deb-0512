@@ -24,3 +24,4 @@
 - pkg:deb/debian/partclone@0.3.40%2Brepack-1?arch=i386
 - pkg:deb/debian/partclone@0.3.40%2Brepack-1?arch=ppc64el
 - pkg:deb/debian/partclone@0.3.40%2Brepack-1?arch=riscv64
+- pkg:deb/debian/partclone@0.3.53-1%2Bb1?arch=riscv64
