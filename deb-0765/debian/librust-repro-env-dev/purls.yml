@@ -15,3 +15,4 @@
 - pkg:deb/debian/librust-repro-env-dev@0.4.4%2Bds-1?arch=riscv64
 - pkg:deb/debian/librust-repro-env-dev@0.4.4%2Bds-1?arch=s390x
 - pkg:deb/debian/librust-repro-env-dev@0.4.6%2Bds-1%2Bb1?arch=riscv64
+- pkg:deb/debian/librust-repro-env-dev@0.4.7%2Bds-1?arch=riscv64
