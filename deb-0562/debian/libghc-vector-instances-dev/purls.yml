@@ -23,4 +23,5 @@
 - pkg:deb/debian/libghc-vector-instances-dev@3.4.3-1%2Bb2?arch=arm64
 - pkg:deb/debian/libghc-vector-instances-dev@3.4.3-1%2Bb2?arch=armhf
 - pkg:deb/debian/libghc-vector-instances-dev@3.4.3-1%2Bb2?arch=i386
+- pkg:deb/debian/libghc-vector-instances-dev@3.4.3-1%2Bb3?arch=i386
 - pkg:deb/debian/libghc-vector-instances-dev@3.4.3-1?arch=loong64
