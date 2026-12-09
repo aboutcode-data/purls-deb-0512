@@ -22,3 +22,5 @@
 - pkg:deb/debian/xtrs@4.9d-3?arch=ppc64el
 - pkg:deb/debian/xtrs@4.9d-3?arch=s390x
 - pkg:deb/debian/xtrs@4.9d-5?arch=amd64
+- pkg:deb/debian/xtrs@4.9d-5?arch=i386
+- pkg:deb/debian/xtrs@4.9d-5?arch=s390x
