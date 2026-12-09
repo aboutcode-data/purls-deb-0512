@@ -20,4 +20,5 @@
 - pkg:deb/debian/libghc-cassava-megaparsec-dev@2.0.4-4?arch=riscv64
 - pkg:deb/debian/libghc-cassava-megaparsec-dev@2.0.4-4?arch=s390x
 - pkg:deb/debian/libghc-cassava-megaparsec-dev@2.1.1-1%2Bb2?arch=i386
+- pkg:deb/debian/libghc-cassava-megaparsec-dev@2.1.1-1%2Bb2?arch=ppc64el
 - pkg:deb/debian/libghc-cassava-megaparsec-dev@2.1.1-1?arch=loong64
