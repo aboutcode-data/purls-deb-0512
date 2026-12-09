@@ -19,4 +19,5 @@
 - pkg:deb/debian/libghc-text-zipper-prof@0.13-2?arch=ppc64el
 - pkg:deb/debian/libghc-text-zipper-prof@0.13-2?arch=riscv64
 - pkg:deb/debian/libghc-text-zipper-prof@0.13-2?arch=s390x
+- pkg:deb/debian/libghc-text-zipper-prof@0.13-3%2Bb3?arch=ppc64el
 - pkg:deb/debian/libghc-text-zipper-prof@0.13-3?arch=loong64
