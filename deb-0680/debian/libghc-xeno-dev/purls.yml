@@ -9,6 +9,7 @@
 - pkg:deb/debian/libghc-xeno-dev@0.6-5%2Bb2?arch=arm64
 - pkg:deb/debian/libghc-xeno-dev@0.6-5%2Bb2?arch=s390x
 - pkg:deb/debian/libghc-xeno-dev@0.6-5%2Bb3?arch=amd64
+- pkg:deb/debian/libghc-xeno-dev@0.6-5%2Bb3?arch=ppc64el
 - pkg:deb/debian/libghc-xeno-dev@0.6-5?arch=amd64
 - pkg:deb/debian/libghc-xeno-dev@0.6-5?arch=arm64
 - pkg:deb/debian/libghc-xeno-dev@0.6-5?arch=armhf
