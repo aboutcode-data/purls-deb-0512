@@ -12,3 +12,4 @@
 - pkg:deb/debian/php-msgpack@2.2.0~rc2-3?arch=ppc64el
 - pkg:deb/debian/php-msgpack@2.2.0~rc2-3?arch=s390x
 - pkg:deb/debian/php-msgpack@3.0.0-1?arch=all
+- pkg:deb/debian/php-msgpack@3.0.1-5?arch=all
