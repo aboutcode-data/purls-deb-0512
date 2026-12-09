@@ -28,4 +28,5 @@
 - pkg:deb/debian/libghc-pandoc-types-dev@1.23.1.1-1?arch=riscv64
 - pkg:deb/debian/libghc-pandoc-types-dev@1.23.1.1-1?arch=s390x
 - pkg:deb/debian/libghc-pandoc-types-dev@1.23.1.2-1%2Bb1?arch=armhf
+- pkg:deb/debian/libghc-pandoc-types-dev@1.23.1.2-1%2Bb1?arch=ppc64el
 - pkg:deb/debian/libghc-pandoc-types-dev@1.23.1.2-1%2Bb1?arch=s390x
