@@ -34,6 +34,13 @@
 - pkg:deb/debian/ruby-xapian@1.4.32-1%2Bb2?arch=ppc64el
 - pkg:deb/debian/ruby-xapian@1.4.32-1%2Bb2?arch=riscv64
 - pkg:deb/debian/ruby-xapian@1.4.32-1%2Bb2?arch=s390x
+- pkg:deb/debian/ruby-xapian@1.4.33-1?arch=amd64
+- pkg:deb/debian/ruby-xapian@1.4.33-1?arch=arm64
+- pkg:deb/debian/ruby-xapian@1.4.33-1?arch=armhf
+- pkg:deb/debian/ruby-xapian@1.4.33-1?arch=i386
+- pkg:deb/debian/ruby-xapian@1.4.33-1?arch=loong64
+- pkg:deb/debian/ruby-xapian@1.4.33-1?arch=ppc64el
+- pkg:deb/debian/ruby-xapian@1.4.33-1?arch=s390x
 - pkg:deb/debian/ruby-xapian@2.1.0-1?arch=amd64
 - pkg:deb/debian/ruby-xapian@2.1.0-1?arch=arm64
 - pkg:deb/debian/ruby-xapian@2.1.0-1?arch=armhf
@@ -41,4 +48,6 @@
 - pkg:deb/debian/ruby-xapian@2.1.0-1?arch=loong64
 - pkg:deb/debian/ruby-xapian@2.1.0-1?arch=ppc64el
 - pkg:deb/debian/ruby-xapian@2.1.0-1?arch=s390x
+- pkg:deb/debian/ruby-xapian@2.2.1-1?arch=amd64
+- pkg:deb/debian/ruby-xapian@2.2.1-1?arch=i386
 - pkg:deb/debian/ruby-xapian@2.2.1-1?arch=ppc64el
