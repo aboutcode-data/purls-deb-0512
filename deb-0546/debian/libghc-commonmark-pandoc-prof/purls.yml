@@ -23,3 +23,5 @@
 - pkg:deb/debian/libghc-commonmark-pandoc-prof@0.2.3-1?arch=ppc64el
 - pkg:deb/debian/libghc-commonmark-pandoc-prof@0.2.3-1?arch=riscv64
 - pkg:deb/debian/libghc-commonmark-pandoc-prof@0.2.3-1?arch=s390x
+- pkg:deb/debian/libghc-commonmark-pandoc-prof@0.3-1%2Bb2?arch=i386
+- pkg:deb/debian/libghc-commonmark-pandoc-prof@0.3-1%2Bb2?arch=s390x
