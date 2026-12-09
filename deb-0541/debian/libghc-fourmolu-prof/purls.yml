@@ -1,0 +1,2 @@
+- pkg:deb/debian/libghc-fourmolu-prof@0.18.0.0-2%2Bb1?arch=ppc64el
+- pkg:deb/debian/libghc-fourmolu-prof@0.18.0.0-2%2Bb1?arch=s390x
