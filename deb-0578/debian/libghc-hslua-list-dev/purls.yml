@@ -7,4 +7,5 @@
 - pkg:deb/debian/libghc-hslua-list-dev@1.1.4-1?arch=riscv64
 - pkg:deb/debian/libghc-hslua-list-dev@1.1.4-1?arch=s390x
 - pkg:deb/debian/libghc-hslua-list-dev@1.1.4-2%2Bb1?arch=i386
+- pkg:deb/debian/libghc-hslua-list-dev@1.1.4-2%2Bb1?arch=ppc64el
 - pkg:deb/debian/libghc-hslua-list-dev@1.1.4-2?arch=loong64
