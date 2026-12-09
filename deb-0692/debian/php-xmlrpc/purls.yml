@@ -1,5 +1,6 @@
 - pkg:deb/debian/php-xmlrpc@1.0.0~rc3-10?arch=all
 - pkg:deb/debian/php-xmlrpc@1.0.0~rc3-13?arch=all
+- pkg:deb/debian/php-xmlrpc@1.0.0~rc3-16?arch=all
 - pkg:deb/debian/php-xmlrpc@1.0.0~rc3-6?arch=amd64
 - pkg:deb/debian/php-xmlrpc@1.0.0~rc3-6?arch=arm64
 - pkg:deb/debian/php-xmlrpc@1.0.0~rc3-6?arch=armel
