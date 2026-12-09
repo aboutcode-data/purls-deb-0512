@@ -5,6 +5,7 @@
 - pkg:deb/debian/libghc-req-prof@3.13.2-1?arch=ppc64el
 - pkg:deb/debian/libghc-req-prof@3.13.2-1?arch=riscv64
 - pkg:deb/debian/libghc-req-prof@3.13.2-1?arch=s390x
+- pkg:deb/debian/libghc-req-prof@3.13.4-1%2Bb3?arch=s390x
 - pkg:deb/debian/libghc-req-prof@3.13.4-1?arch=amd64
 - pkg:deb/debian/libghc-req-prof@3.13.4-1?arch=arm64
 - pkg:deb/debian/libghc-req-prof@3.13.4-1?arch=armhf

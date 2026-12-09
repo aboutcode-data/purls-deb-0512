@@ -30,4 +30,7 @@
 - pkg:deb/debian/libghc-simple-sendfile-dev@0.2.32-4?arch=ppc64el
 - pkg:deb/debian/libghc-simple-sendfile-dev@0.2.32-4?arch=riscv64
 - pkg:deb/debian/libghc-simple-sendfile-dev@0.2.32-4?arch=s390x
+- pkg:deb/debian/libghc-simple-sendfile-dev@0.2.33-1?arch=amd64
 - pkg:deb/debian/libghc-simple-sendfile-dev@0.2.33-1?arch=arm64
+- pkg:deb/debian/libghc-simple-sendfile-dev@0.2.33-1?arch=ppc64el
+- pkg:deb/debian/libghc-simple-sendfile-dev@0.2.33-1?arch=s390x
