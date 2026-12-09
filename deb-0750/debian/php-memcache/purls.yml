@@ -11,4 +11,6 @@
 - pkg:deb/debian/php-memcache@8.0%2B4.0.5.2%2B3.0.9~20170802.e702b5f9-3?arch=arm64
 - pkg:deb/debian/php-memcache@8.0%2B4.0.5.2%2B3.0.9~20170802.e702b5f9-3?arch=armhf
 - pkg:deb/debian/php-memcache@8.0%2B4.0.5.2%2B3.0.9~20170802.e702b5f9-3?arch=i386
+- pkg:deb/debian/php-memcache@8.2-11?arch=all
 - pkg:deb/debian/php-memcache@8.2-5?arch=all
+- pkg:deb/debian/php-memcache@8.6-1?arch=all
