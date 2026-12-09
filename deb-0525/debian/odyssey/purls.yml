@@ -7,3 +7,9 @@
 - pkg:deb/debian/odyssey@1.5.4-1?arch=arm64
 - pkg:deb/debian/odyssey@1.5.4-1?arch=loong64
 - pkg:deb/debian/odyssey@1.5.4-1?arch=ppc64el
+- pkg:deb/debian/odyssey@1.5.5-1?arch=amd64
+- pkg:deb/debian/odyssey@1.5.5-1?arch=arm64
+- pkg:deb/debian/odyssey@1.5.5-1?arch=loong64
+- pkg:deb/debian/odyssey@1.5.5-1?arch=ppc64el
+- pkg:deb/debian/odyssey@1.5.5-1?arch=riscv64
+- pkg:deb/debian/odyssey@1.5.5-1?arch=s390x
