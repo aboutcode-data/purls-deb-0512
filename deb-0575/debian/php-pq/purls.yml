@@ -1,1 +1,2 @@
+- pkg:deb/debian/php-pq@2.2.3-13?arch=all
 - pkg:deb/debian/php-pq@2.2.3-6?arch=all
