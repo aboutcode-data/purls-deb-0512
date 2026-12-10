@@ -21,6 +21,8 @@
 - pkg:deb/debian/libghc-warp-tls-prof@3.4.13-1?arch=ppc64el
 - pkg:deb/debian/libghc-warp-tls-prof@3.4.13-1?arch=riscv64
 - pkg:deb/debian/libghc-warp-tls-prof@3.4.13-1?arch=s390x
+- pkg:deb/debian/libghc-warp-tls-prof@3.4.14-1?arch=armhf
+- pkg:deb/debian/libghc-warp-tls-prof@3.4.14-1?arch=i386
 - pkg:deb/debian/libghc-warp-tls-prof@3.4.7-1%2Bb1?arch=ppc64el
 - pkg:deb/debian/libghc-warp-tls-prof@3.4.7-1%2Bb1?arch=riscv64
 - pkg:deb/debian/libghc-warp-tls-prof@3.4.7-1%2Bb1?arch=s390x
