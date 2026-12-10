@@ -2,3 +2,4 @@
 - pkg:deb/debian/gatus@5.38.0-1?arch=armhf
 - pkg:deb/debian/gatus@5.38.0-1?arch=i386
 - pkg:deb/debian/gatus@5.38.0-1?arch=ppc64el
+- pkg:deb/debian/gatus@5.38.0-1?arch=s390x

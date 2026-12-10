@@ -26,3 +26,4 @@
 - pkg:deb/debian/libgmp-dev@6.3.0%2Bdfsg-5?arch=ppc64el
 - pkg:deb/debian/libgmp-dev@6.3.0%2Bdfsg-5?arch=riscv64
 - pkg:deb/debian/libgmp-dev@6.3.0%2Bdfsg-5?arch=s390x
+- pkg:deb/debian/libgmp-dev@6.3.0%2Bdfsg-6?arch=riscv64
