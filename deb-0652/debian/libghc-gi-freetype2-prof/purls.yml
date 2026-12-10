@@ -24,3 +24,9 @@
 - pkg:deb/debian/libghc-gi-freetype2-prof@2.0.5-2?arch=ppc64el
 - pkg:deb/debian/libghc-gi-freetype2-prof@2.0.5-2?arch=riscv64
 - pkg:deb/debian/libghc-gi-freetype2-prof@2.0.5-2?arch=s390x
+- pkg:deb/debian/libghc-gi-freetype2-prof@2.0.5-3?arch=amd64
+- pkg:deb/debian/libghc-gi-freetype2-prof@2.0.5-3?arch=arm64
+- pkg:deb/debian/libghc-gi-freetype2-prof@2.0.5-3?arch=armhf
+- pkg:deb/debian/libghc-gi-freetype2-prof@2.0.5-3?arch=i386
+- pkg:deb/debian/libghc-gi-freetype2-prof@2.0.5-3?arch=ppc64el
+- pkg:deb/debian/libghc-gi-freetype2-prof@2.0.5-3?arch=s390x
