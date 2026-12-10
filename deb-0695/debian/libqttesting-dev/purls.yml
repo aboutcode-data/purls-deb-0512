@@ -5,3 +5,5 @@
 - pkg:deb/debian/libqttesting-dev@1.0.1-1?arch=loong64
 - pkg:deb/debian/libqttesting-dev@1.0.1-1?arch=ppc64el
 - pkg:deb/debian/libqttesting-dev@1.0.1-1?arch=s390x
+- pkg:deb/debian/libqttesting-dev@1.0.1-2?arch=loong64
+- pkg:deb/debian/libqttesting-dev@1.0.1-2?arch=riscv64
