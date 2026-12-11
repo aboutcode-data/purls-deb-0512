@@ -33,3 +33,5 @@
 - pkg:deb/debian/libghc-bv-sized-dev@1.0.6-1?arch=ppc64el
 - pkg:deb/debian/libghc-bv-sized-dev@1.0.6-1?arch=riscv64
 - pkg:deb/debian/libghc-bv-sized-dev@1.0.6-1?arch=s390x
+- pkg:deb/debian/libghc-bv-sized-dev@1.0.8-1?arch=arm64
+- pkg:deb/debian/libghc-bv-sized-dev@1.0.8-1?arch=armhf
