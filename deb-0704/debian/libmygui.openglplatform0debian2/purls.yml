@@ -1,2 +1,3 @@
 - pkg:deb/debian/libmygui.openglplatform0debian2@3.4.4%2Bdfsg-2%2Bb1?arch=amd64
 - pkg:deb/debian/libmygui.openglplatform0debian2@3.4.4%2Bdfsg-2%2Bb1?arch=i386
+- pkg:deb/debian/libmygui.openglplatform0debian2@3.4.4%2Bdfsg-2%2Bb1?arch=s390x

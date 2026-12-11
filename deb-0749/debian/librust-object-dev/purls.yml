@@ -26,3 +26,5 @@
 - pkg:deb/debian/librust-object-dev@0.36.5-4?arch=ppc64el
 - pkg:deb/debian/librust-object-dev@0.36.5-4?arch=riscv64
 - pkg:deb/debian/librust-object-dev@0.36.5-4?arch=s390x
+- pkg:deb/debian/librust-object-dev@0.41.1-1?arch=loong64
+- pkg:deb/debian/librust-object-dev@0.41.1-1?arch=s390x
