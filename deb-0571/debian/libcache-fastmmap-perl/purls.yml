@@ -34,3 +34,5 @@
 - pkg:deb/debian/libcache-fastmmap-perl@1.66-1?arch=ppc64el
 - pkg:deb/debian/libcache-fastmmap-perl@1.66-1?arch=riscv64
 - pkg:deb/debian/libcache-fastmmap-perl@1.66-1?arch=s390x
+- pkg:deb/debian/libcache-fastmmap-perl@1.67-1?arch=loong64
+- pkg:deb/debian/libcache-fastmmap-perl@1.67-1?arch=s390x

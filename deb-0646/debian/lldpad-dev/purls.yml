@@ -26,3 +26,7 @@
 - pkg:deb/debian/lldpad-dev@1.1.1-1%2Bb2?arch=riscv64
 - pkg:deb/debian/lldpad-dev@1.1.1-1%2Bb2?arch=s390x
 - pkg:deb/debian/lldpad-dev@1.1.1-1%2Bb3?arch=arm64
+- pkg:deb/debian/lldpad-dev@1.2.0-2?arch=arm64
+- pkg:deb/debian/lldpad-dev@1.2.0-2?arch=armhf
+- pkg:deb/debian/lldpad-dev@1.2.0-2?arch=loong64
+- pkg:deb/debian/lldpad-dev@1.2.0-2?arch=s390x
