@@ -16,4 +16,5 @@
 - pkg:deb/debian/libghc-data-reify-dev@0.6.3-6?arch=riscv64
 - pkg:deb/debian/libghc-data-reify-dev@0.6.3-6?arch=s390x
 - pkg:deb/debian/libghc-data-reify-dev@0.6.4-1%2Bb2?arch=ppc64el
+- pkg:deb/debian/libghc-data-reify-dev@0.6.4-1%2Bb3?arch=loong64
 - pkg:deb/debian/libghc-data-reify-dev@0.6.4-1?arch=loong64
