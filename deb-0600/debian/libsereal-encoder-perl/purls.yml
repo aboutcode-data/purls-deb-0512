@@ -38,3 +38,4 @@
 - pkg:deb/debian/libsereal-encoder-perl@7.008%2Bds-1?arch=i386
 - pkg:deb/debian/libsereal-encoder-perl@7.008%2Bds-1?arch=ppc64el
 - pkg:deb/debian/libsereal-encoder-perl@7.012%2Bds-1?arch=loong64
+- pkg:deb/debian/libsereal-encoder-perl@7.013%2Bds-1?arch=loong64
