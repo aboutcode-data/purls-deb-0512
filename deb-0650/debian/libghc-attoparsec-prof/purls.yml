@@ -20,4 +20,5 @@
 - pkg:deb/debian/libghc-attoparsec-prof@0.14.4-4?arch=riscv64
 - pkg:deb/debian/libghc-attoparsec-prof@0.14.4-4?arch=s390x
 - pkg:deb/debian/libghc-attoparsec-prof@0.14.4-7%2Bb3?arch=ppc64el
+- pkg:deb/debian/libghc-attoparsec-prof@0.14.4-7%2Bb4?arch=loong64
 - pkg:deb/debian/libghc-attoparsec-prof@0.14.4-7?arch=loong64

@@ -23,6 +23,7 @@
 - pkg:deb/debian/libexodusii-dev@6.02.dfsg.1-12?arch=riscv64
 - pkg:deb/debian/libexodusii-dev@6.02.dfsg.1-12?arch=s390x
 - pkg:deb/debian/libexodusii-dev@6.02.dfsg.1-13?arch=loong64
+- pkg:deb/debian/libexodusii-dev@6.02.dfsg.1-13?arch=riscv64
 - pkg:deb/debian/libexodusii-dev@6.02.dfsg.1-13?arch=s390x
 - pkg:deb/debian/libexodusii-dev@6.02.dfsg.1-8%2Bb3?arch=amd64
 - pkg:deb/debian/libexodusii-dev@6.02.dfsg.1-8%2Bb3?arch=arm64

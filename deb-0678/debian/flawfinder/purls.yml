@@ -1,2 +1,3 @@
 - pkg:deb/debian/flawfinder@2.0.10-0.1?arch=all
 - pkg:deb/debian/flawfinder@2.0.19-1.1?arch=all
+- pkg:deb/debian/flawfinder@2.0.20-0.1?arch=all

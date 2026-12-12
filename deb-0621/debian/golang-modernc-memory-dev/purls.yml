@@ -1,1 +1,2 @@
 - pkg:deb/debian/golang-modernc-memory-dev@1.11.0%2Bdfsg-3?arch=all
+- pkg:deb/debian/golang-modernc-memory-dev@1.13.2-1?arch=all

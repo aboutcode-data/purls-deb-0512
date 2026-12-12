@@ -20,6 +20,7 @@
 - pkg:deb/debian/gcl27-tk@2.7.1-46?arch=i386
 - pkg:deb/debian/gcl27-tk@2.7.1-46?arch=loong64
 - pkg:deb/debian/gcl27-tk@2.7.1-46?arch=ppc64el
+- pkg:deb/debian/gcl27-tk@2.7.1-46?arch=riscv64
 - pkg:deb/debian/gcl27-tk@2.7.1-46?arch=s390x
 - pkg:deb/debian/gcl27-tk@2.7.1-4?arch=amd64
 - pkg:deb/debian/gcl27-tk@2.7.1-4?arch=arm64
