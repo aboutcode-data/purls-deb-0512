@@ -38,3 +38,5 @@
 - pkg:deb/debian/libuim-scm0@2.0.0-3?arch=i386
 - pkg:deb/debian/libuim-scm0@2.0.0-3?arch=loong64
 - pkg:deb/debian/libuim-scm0@2.0.0-3?arch=ppc64el
+- pkg:deb/debian/libuim-scm0@2.0.0-3?arch=riscv64
+- pkg:deb/debian/libuim-scm0@2.0.0-3?arch=s390x
