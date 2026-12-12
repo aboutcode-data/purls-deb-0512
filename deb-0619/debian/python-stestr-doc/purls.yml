@@ -4,4 +4,5 @@
 - pkg:deb/debian/python-stestr-doc@4.2.0-1?arch=all
 - pkg:deb/debian/python-stestr-doc@4.2.0-2?arch=all
 - pkg:deb/debian/python-stestr-doc@4.2.1-11?arch=all
+- pkg:deb/debian/python-stestr-doc@4.2.1-16?arch=all
 - pkg:deb/debian/python-stestr-doc@4.2.1-8?arch=all
