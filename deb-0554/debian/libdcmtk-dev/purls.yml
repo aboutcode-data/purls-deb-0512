@@ -42,3 +42,4 @@
 - pkg:deb/debian/libdcmtk-dev@3.7.0%2Breally3.7.0-0%2Bexp1?arch=ppc64el
 - pkg:deb/debian/libdcmtk-dev@3.7.0%2Breally3.7.0-0%2Bexp1?arch=riscv64
 - pkg:deb/debian/libdcmtk-dev@3.7.0%2Breally3.7.0-0%2Bexp1?arch=s390x
+- pkg:deb/debian/libdcmtk-dev@3.7.1%2Bdfsg-1~0exp0?arch=ppc64el

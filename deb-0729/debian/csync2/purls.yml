@@ -27,3 +27,11 @@
 - pkg:deb/debian/csync2@2.0-42-g83b3644-4?arch=ppc64el
 - pkg:deb/debian/csync2@2.0-42-g83b3644-4?arch=riscv64
 - pkg:deb/debian/csync2@2.0-42-g83b3644-4?arch=s390x
+- pkg:deb/debian/csync2@2.0-42-g83b3644-8?arch=amd64
+- pkg:deb/debian/csync2@2.0-42-g83b3644-8?arch=arm64
+- pkg:deb/debian/csync2@2.0-42-g83b3644-8?arch=armhf
+- pkg:deb/debian/csync2@2.0-42-g83b3644-8?arch=i386
+- pkg:deb/debian/csync2@2.0-42-g83b3644-8?arch=loong64
+- pkg:deb/debian/csync2@2.0-42-g83b3644-8?arch=ppc64el
+- pkg:deb/debian/csync2@2.0-42-g83b3644-8?arch=riscv64
+- pkg:deb/debian/csync2@2.0-42-g83b3644-8?arch=s390x
