@@ -16,6 +16,10 @@
 - pkg:deb/debian/libwine-dev@11.0~repack-3?arch=i386
 - pkg:deb/debian/libwine-dev@11.23~repack-1?arch=amd64
 - pkg:deb/debian/libwine-dev@11.23~repack-1?arch=i386
+- pkg:deb/debian/libwine-dev@12.0~rc2~repack-1?arch=amd64
+- pkg:deb/debian/libwine-dev@12.0~rc2~repack-1?arch=arm64
+- pkg:deb/debian/libwine-dev@12.0~rc2~repack-1?arch=armhf
+- pkg:deb/debian/libwine-dev@12.0~rc2~repack-1?arch=i386
 - pkg:deb/debian/libwine-dev@5.0.3-3?arch=amd64
 - pkg:deb/debian/libwine-dev@5.0.3-3?arch=arm64
 - pkg:deb/debian/libwine-dev@5.0.3-3?arch=armhf
