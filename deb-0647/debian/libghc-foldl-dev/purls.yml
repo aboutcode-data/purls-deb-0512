@@ -21,6 +21,7 @@
 - pkg:deb/debian/libghc-foldl-dev@1.4.18-1%2Bb4?arch=arm64
 - pkg:deb/debian/libghc-foldl-dev@1.4.18-1%2Bb4?arch=armhf
 - pkg:deb/debian/libghc-foldl-dev@1.4.18-1%2Bb4?arch=i386
+- pkg:deb/debian/libghc-foldl-dev@1.4.18-1%2Bb4?arch=loong64
 - pkg:deb/debian/libghc-foldl-dev@1.4.18-1%2Bb4?arch=ppc64el
 - pkg:deb/debian/libghc-foldl-dev@1.4.18-1%2Bb4?arch=s390x
 - pkg:deb/debian/libghc-foldl-dev@1.4.18-1?arch=loong64
