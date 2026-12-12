@@ -1,3 +1,7 @@
+- pkg:deb/debian/libghc-pantry-prof@0.10.1-1%2Bb4?arch=armhf
+- pkg:deb/debian/libghc-pantry-prof@0.10.1-1%2Bb4?arch=i386
+- pkg:deb/debian/libghc-pantry-prof@0.10.1-1%2Bb5?arch=amd64
+- pkg:deb/debian/libghc-pantry-prof@0.10.1-1%2Bb5?arch=ppc64el
 - pkg:deb/debian/libghc-pantry-prof@0.10.1-1?arch=amd64
 - pkg:deb/debian/libghc-pantry-prof@0.10.1-1?arch=arm64
 - pkg:deb/debian/libghc-pantry-prof@0.10.1-1?arch=armhf

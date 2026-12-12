@@ -19,5 +19,6 @@
 - pkg:deb/debian/libghc-megaparsec-dev@9.5.0-1?arch=ppc64el
 - pkg:deb/debian/libghc-megaparsec-dev@9.5.0-1?arch=riscv64
 - pkg:deb/debian/libghc-megaparsec-dev@9.5.0-1?arch=s390x
+- pkg:deb/debian/libghc-megaparsec-dev@9.7.0-1%2Bb4?arch=loong64
 - pkg:deb/debian/libghc-megaparsec-dev@9.7.0-1%2Bb4?arch=ppc64el
 - pkg:deb/debian/libghc-megaparsec-dev@9.7.0-1?arch=loong64

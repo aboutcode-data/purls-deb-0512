@@ -25,4 +25,5 @@
 - pkg:deb/debian/libghc-mwc-random-prof@0.15.2.0-1%2Bb3?arch=i386
 - pkg:deb/debian/libghc-mwc-random-prof@0.15.2.0-1%2Bb3?arch=s390x
 - pkg:deb/debian/libghc-mwc-random-prof@0.15.2.0-1?arch=loong64
+- pkg:deb/debian/libghc-mwc-random-prof@0.15.3.0-1?arch=loong64
 - pkg:deb/debian/libghc-mwc-random-prof@0.15.3.0-1?arch=ppc64el
