@@ -6,3 +6,4 @@
 - pkg:deb/debian/libncursesada6.2.4@6.3.20211021-13?arch=ppc64el
 - pkg:deb/debian/libncursesada6.2.4@6.3.20211021-13?arch=riscv64
 - pkg:deb/debian/libncursesada6.2.4@6.3.20211021-13?arch=s390x
+- pkg:deb/debian/libncursesada6.2.4@6.6.20251230-1%2Bb2?arch=loong64
