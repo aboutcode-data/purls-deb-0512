@@ -72,3 +72,4 @@
 - pkg:deb/debian/swupdate@2026.12%2Bdfsg-2?arch=ppc64el
 - pkg:deb/debian/swupdate@2026.12%2Bdfsg-2?arch=riscv64
 - pkg:deb/debian/swupdate@2026.12%2Bdfsg-2?arch=s390x
+- pkg:deb/debian/swupdate@2026.12%2Bdfsg-2~bpo13%2B1?arch=ppc64el
