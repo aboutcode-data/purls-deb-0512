@@ -1,3 +1,4 @@
+- pkg:deb/debian/libghc-scientific-prof@0.3.10.0-1%2Bb2?arch=loong64
 - pkg:deb/debian/libghc-scientific-prof@0.3.10.0-1%2Bb2?arch=ppc64el
 - pkg:deb/debian/libghc-scientific-prof@0.3.6.2-4%2Bb1?arch=amd64
 - pkg:deb/debian/libghc-scientific-prof@0.3.6.2-4%2Bb1?arch=arm64

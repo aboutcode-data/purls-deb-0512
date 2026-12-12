@@ -19,4 +19,5 @@
 - pkg:deb/debian/libghc-tar-dev@0.5.1.1-5?arch=ppc64el
 - pkg:deb/debian/libghc-tar-dev@0.5.1.1-5?arch=riscv64
 - pkg:deb/debian/libghc-tar-dev@0.5.1.1-5?arch=s390x
+- pkg:deb/debian/libghc-tar-dev@0.6.4.0-3%2Bb2?arch=loong64
 - pkg:deb/debian/libghc-tar-dev@0.6.4.0-3%2Bb2?arch=ppc64el

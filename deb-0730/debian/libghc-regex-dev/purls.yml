@@ -13,5 +13,6 @@
 - pkg:deb/debian/libghc-regex-dev@1.1.0.2-4?arch=ppc64el
 - pkg:deb/debian/libghc-regex-dev@1.1.0.2-4?arch=riscv64
 - pkg:deb/debian/libghc-regex-dev@1.1.0.2-4?arch=s390x
+- pkg:deb/debian/libghc-regex-dev@1.1.0.2-5%2Bb3?arch=loong64
 - pkg:deb/debian/libghc-regex-dev@1.1.0.2-5%2Bb3?arch=ppc64el
 - pkg:deb/debian/libghc-regex-dev@1.1.0.2-5?arch=loong64

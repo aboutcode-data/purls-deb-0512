@@ -19,5 +19,6 @@
 - pkg:deb/debian/libghc-spool-prof@0.1-5?arch=ppc64el
 - pkg:deb/debian/libghc-spool-prof@0.1-5?arch=riscv64
 - pkg:deb/debian/libghc-spool-prof@0.1-5?arch=s390x
+- pkg:deb/debian/libghc-spool-prof@0.1-6%2Bb3?arch=loong64
 - pkg:deb/debian/libghc-spool-prof@0.1-6%2Bb3?arch=ppc64el
 - pkg:deb/debian/libghc-spool-prof@0.1-6?arch=loong64
