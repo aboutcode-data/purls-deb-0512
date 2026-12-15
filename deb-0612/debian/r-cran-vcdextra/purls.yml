@@ -1,3 +1,4 @@
 - pkg:deb/debian/r-cran-vcdextra@0.7-5-1?arch=all
 - pkg:deb/debian/r-cran-vcdextra@0.8-2-1?arch=all
 - pkg:deb/debian/r-cran-vcdextra@0.8-5-1?arch=all
+- pkg:deb/debian/r-cran-vcdextra@0.9.9-1?arch=all
