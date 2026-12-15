@@ -57,6 +57,8 @@
 - pkg:deb/debian/hyperv-daemons@7.3.1-1~exp1?arch=amd64
 - pkg:deb/debian/hyperv-daemons@7.3.1-1~exp1?arch=arm64
 - pkg:deb/debian/hyperv-daemons@7.3.1-1~exp1?arch=i386
+- pkg:deb/debian/hyperv-daemons@7.3.9-1?arch=amd64
+- pkg:deb/debian/hyperv-daemons@7.3.9-1?arch=arm64
 - pkg:deb/debian/hyperv-daemons@7.3~rc7-1~exp1?arch=amd64
 - pkg:deb/debian/hyperv-daemons@7.3~rc7-1~exp1?arch=arm64
 - pkg:deb/debian/hyperv-daemons@7.3~rc7-1~exp1?arch=i386
