@@ -1,1 +1,2 @@
 - pkg:deb/debian/python3-zamg@0.3.6-2?arch=all
+- pkg:deb/debian/python3-zamg@0.6.1-1?arch=all
