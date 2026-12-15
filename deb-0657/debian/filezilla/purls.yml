@@ -34,3 +34,4 @@
 - pkg:deb/debian/filezilla@3.69.6-1?arch=ppc64el
 - pkg:deb/debian/filezilla@3.69.6-1?arch=riscv64
 - pkg:deb/debian/filezilla@3.69.6-1?arch=s390x
+- pkg:deb/debian/filezilla@3.72.1-1?arch=riscv64

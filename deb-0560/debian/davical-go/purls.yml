@@ -5,3 +5,4 @@
 - pkg:deb/debian/davical-go@1.0.5-1?arch=loong64
 - pkg:deb/debian/davical-go@1.0.5-1?arch=ppc64el
 - pkg:deb/debian/davical-go@1.0.5-1?arch=s390x
+- pkg:deb/debian/davical-go@1.0.6-1?arch=riscv64
