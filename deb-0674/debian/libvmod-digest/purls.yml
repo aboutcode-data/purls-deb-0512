@@ -1,0 +1,5 @@
+- pkg:deb/debian/libvmod-digest@6.4%2B20260923-1?arch=amd64
+- pkg:deb/debian/libvmod-digest@6.4%2B20260923-1?arch=arm64
+- pkg:deb/debian/libvmod-digest@6.4%2B20260923-1?arch=loong64
+- pkg:deb/debian/libvmod-digest@6.4%2B20260923-1?arch=ppc64el
+- pkg:deb/debian/libvmod-digest@6.4%2B20260923-1?arch=s390x
