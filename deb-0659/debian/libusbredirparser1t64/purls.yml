@@ -6,3 +6,4 @@
 - pkg:deb/debian/libusbredirparser1t64@0.15.0-1?arch=ppc64el
 - pkg:deb/debian/libusbredirparser1t64@0.15.0-1?arch=riscv64
 - pkg:deb/debian/libusbredirparser1t64@0.15.0-1?arch=s390x
+- pkg:deb/debian/libusbredirparser1t64@0.15.0-3?arch=riscv64
