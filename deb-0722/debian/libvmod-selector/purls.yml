@@ -1,0 +1,5 @@
+- pkg:deb/debian/libvmod-selector@2.6.0%2B20260928-1?arch=amd64
+- pkg:deb/debian/libvmod-selector@2.6.0%2B20260928-1?arch=arm64
+- pkg:deb/debian/libvmod-selector@2.6.0%2B20260928-1?arch=loong64
+- pkg:deb/debian/libvmod-selector@2.6.0%2B20260928-1?arch=ppc64el
+- pkg:deb/debian/libvmod-selector@2.6.0%2B20260928-1?arch=s390x
