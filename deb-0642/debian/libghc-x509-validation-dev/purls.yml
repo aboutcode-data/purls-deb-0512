@@ -25,5 +25,6 @@
 - pkg:deb/debian/libghc-x509-validation-dev@1.6.12-4%2Bb3?arch=i386
 - pkg:deb/debian/libghc-x509-validation-dev@1.6.12-4%2Bb3?arch=loong64
 - pkg:deb/debian/libghc-x509-validation-dev@1.6.12-4%2Bb3?arch=ppc64el
+- pkg:deb/debian/libghc-x509-validation-dev@1.6.12-4%2Bb3?arch=riscv64
 - pkg:deb/debian/libghc-x509-validation-dev@1.6.12-4%2Bb3?arch=s390x
 - pkg:deb/debian/libghc-x509-validation-dev@1.6.12-4?arch=loong64
