@@ -34,3 +34,4 @@
 - pkg:deb/debian/python3-avogadro@1.97.0-3%2Bb1?arch=mipsel
 - pkg:deb/debian/python3-avogadro@1.97.0-3%2Bb1?arch=ppc64el
 - pkg:deb/debian/python3-avogadro@1.97.0-3%2Bb1?arch=s390x
+- pkg:deb/debian/python3-avogadro@2.1.0%2Bds-1?arch=riscv64
