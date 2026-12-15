@@ -25,4 +25,5 @@
 - pkg:deb/debian/libghc-dependent-sum-template-prof@0.2.0.2-1%2Bb3?arch=i386
 - pkg:deb/debian/libghc-dependent-sum-template-prof@0.2.0.2-1%2Bb3?arch=loong64
 - pkg:deb/debian/libghc-dependent-sum-template-prof@0.2.0.2-1%2Bb3?arch=ppc64el
+- pkg:deb/debian/libghc-dependent-sum-template-prof@0.2.0.2-1%2Bb3?arch=riscv64
 - pkg:deb/debian/libghc-dependent-sum-template-prof@0.2.0.2-1%2Bb3?arch=s390x

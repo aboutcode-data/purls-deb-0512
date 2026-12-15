@@ -13,6 +13,7 @@
 - pkg:deb/debian/libgtksourceview-5-tests@5.18.0-2?arch=ppc64el
 - pkg:deb/debian/libgtksourceview-5-tests@5.18.0-2?arch=riscv64
 - pkg:deb/debian/libgtksourceview-5-tests@5.18.0-2?arch=s390x
+- pkg:deb/debian/libgtksourceview-5-tests@5.22.1-1?arch=riscv64
 - pkg:deb/debian/libgtksourceview-5-tests@5.6.2-1?arch=amd64
 - pkg:deb/debian/libgtksourceview-5-tests@5.6.2-1?arch=arm64
 - pkg:deb/debian/libgtksourceview-5-tests@5.6.2-1?arch=armel
