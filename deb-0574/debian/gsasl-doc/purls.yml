@@ -2,3 +2,4 @@
 - pkg:deb/debian/gsasl-doc@2.2.0-1?arch=all
 - pkg:deb/debian/gsasl-doc@2.2.2-1.1?arch=all
 - pkg:deb/debian/gsasl-doc@2.2.2-4?arch=all
+- pkg:deb/debian/gsasl-doc@2.2.5-1?arch=all

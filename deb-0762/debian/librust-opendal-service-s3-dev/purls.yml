@@ -1,0 +1,4 @@
+- pkg:deb/debian/librust-opendal-service-s3-dev@0.59.5-1?arch=arm64
+- pkg:deb/debian/librust-opendal-service-s3-dev@0.59.5-1?arch=armhf
+- pkg:deb/debian/librust-opendal-service-s3-dev@0.59.5-1?arch=loong64
+- pkg:deb/debian/librust-opendal-service-s3-dev@0.59.5-1?arch=ppc64el

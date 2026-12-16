@@ -5,3 +5,7 @@
 - pkg:deb/debian/librust-reqsign-google-dev@3.0.1-1?arch=loong64
 - pkg:deb/debian/librust-reqsign-google-dev@3.0.1-1?arch=ppc64el
 - pkg:deb/debian/librust-reqsign-google-dev@3.0.1-1?arch=s390x
+- pkg:deb/debian/librust-reqsign-google-dev@3.2.0-1?arch=arm64
+- pkg:deb/debian/librust-reqsign-google-dev@3.2.0-1?arch=armhf
+- pkg:deb/debian/librust-reqsign-google-dev@3.2.0-1?arch=loong64
+- pkg:deb/debian/librust-reqsign-google-dev@3.2.0-1?arch=ppc64el
