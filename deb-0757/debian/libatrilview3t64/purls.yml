@@ -13,3 +13,4 @@
 - pkg:deb/debian/libatrilview3t64@1.28.2-1?arch=ppc64el
 - pkg:deb/debian/libatrilview3t64@1.28.2-1?arch=riscv64
 - pkg:deb/debian/libatrilview3t64@1.28.2-1?arch=s390x
+- pkg:deb/debian/libatrilview3t64@1.28.4-2?arch=riscv64
