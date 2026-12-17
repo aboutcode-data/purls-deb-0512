@@ -2,3 +2,4 @@
 - pkg:deb/debian/libpapers-doc@49.2-1?arch=all
 - pkg:deb/debian/libpapers-doc@49.2-2?arch=all
 - pkg:deb/debian/libpapers-doc@49.8-2?arch=all
+- pkg:deb/debian/libpapers-doc@51.1-1?arch=all

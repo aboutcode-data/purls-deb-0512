@@ -3,3 +3,4 @@
 - pkg:deb/debian/maven-debian-helper@2.6.9?arch=all
 - pkg:deb/debian/maven-debian-helper@2.6?arch=all
 - pkg:deb/debian/maven-debian-helper@2.8.4?arch=all
+- pkg:deb/debian/maven-debian-helper@2.8.6?arch=all

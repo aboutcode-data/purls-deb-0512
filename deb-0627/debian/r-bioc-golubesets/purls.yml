@@ -1,1 +1,2 @@
 - pkg:deb/debian/r-bioc-golubesets@1.48.0-2?arch=all
+- pkg:deb/debian/r-bioc-golubesets@1.56.0-1?arch=all
