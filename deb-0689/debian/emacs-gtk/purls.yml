@@ -35,3 +35,6 @@
 - pkg:deb/debian/emacs-gtk@30.2%2B1-2?arch=ppc64el
 - pkg:deb/debian/emacs-gtk@30.2%2B1-2?arch=riscv64
 - pkg:deb/debian/emacs-gtk@30.2%2B1-2?arch=s390x
+- pkg:deb/debian/emacs-gtk@31.1%2B1-1?arch=i386
+- pkg:deb/debian/emacs-gtk@31.1%2B1-1?arch=loong64
+- pkg:deb/debian/emacs-gtk@31.1%2B1-1?arch=ppc64el
