@@ -2,3 +2,4 @@
 - pkg:deb/debian/im-config@0.55-2?arch=all
 - pkg:deb/debian/im-config@0.57-2?arch=all
 - pkg:deb/debian/im-config@0.58-1?arch=all
+- pkg:deb/debian/im-config@1.2?arch=all
