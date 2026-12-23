@@ -4,6 +4,13 @@
 - pkg:deb/debian/megaglest@3.13.0-10.1?arch=ppc64el
 - pkg:deb/debian/megaglest@3.13.0-10.1?arch=riscv64
 - pkg:deb/debian/megaglest@3.13.0-10.1?arch=s390x
+- pkg:deb/debian/megaglest@3.13.0-11?arch=amd64
+- pkg:deb/debian/megaglest@3.13.0-11?arch=arm64
+- pkg:deb/debian/megaglest@3.13.0-11?arch=armhf
+- pkg:deb/debian/megaglest@3.13.0-11?arch=i386
+- pkg:deb/debian/megaglest@3.13.0-11?arch=loong64
+- pkg:deb/debian/megaglest@3.13.0-11?arch=ppc64el
+- pkg:deb/debian/megaglest@3.13.0-11?arch=s390x
 - pkg:deb/debian/megaglest@3.13.0-6?arch=amd64
 - pkg:deb/debian/megaglest@3.13.0-6?arch=arm64
 - pkg:deb/debian/megaglest@3.13.0-6?arch=armhf
