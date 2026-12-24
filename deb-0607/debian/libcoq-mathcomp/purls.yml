@@ -26,3 +26,4 @@
 - pkg:deb/debian/libcoq-mathcomp@2.6.0-3%2Bb3?arch=ppc64el
 - pkg:deb/debian/libcoq-mathcomp@2.6.0-3%2Bb3?arch=riscv64
 - pkg:deb/debian/libcoq-mathcomp@2.6.0-3%2Bb3?arch=s390x
+- pkg:deb/debian/libcoq-mathcomp@2.6.0-4?arch=amd64
