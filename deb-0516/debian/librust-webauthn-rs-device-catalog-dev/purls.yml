@@ -5,3 +5,8 @@
 - pkg:deb/debian/librust-webauthn-rs-device-catalog-dev@0.5.0~20230418-1?arch=ppc64el
 - pkg:deb/debian/librust-webauthn-rs-device-catalog-dev@0.5.0~20230418-1?arch=riscv64
 - pkg:deb/debian/librust-webauthn-rs-device-catalog-dev@0.5.0~20230418-1?arch=s390x
+- pkg:deb/debian/librust-webauthn-rs-device-catalog-dev@0.5.0~20230418-3?arch=amd64
+- pkg:deb/debian/librust-webauthn-rs-device-catalog-dev@0.5.0~20230418-3?arch=arm64
+- pkg:deb/debian/librust-webauthn-rs-device-catalog-dev@0.5.0~20230418-3?arch=armhf
+- pkg:deb/debian/librust-webauthn-rs-device-catalog-dev@0.5.0~20230418-3?arch=loong64
+- pkg:deb/debian/librust-webauthn-rs-device-catalog-dev@0.5.0~20230418-3?arch=ppc64el

@@ -11,6 +11,9 @@
 - pkg:deb/debian/sash@3.8-5%2Bb26?arch=mipsel
 - pkg:deb/debian/sash@3.8-5%2Bb26?arch=ppc64el
 - pkg:deb/debian/sash@3.8-5%2Bb26?arch=s390x
+- pkg:deb/debian/sash@3.8-7%2Bb33?arch=amd64
+- pkg:deb/debian/sash@3.8-7%2Bb33?arch=i386
+- pkg:deb/debian/sash@3.8-7%2Bb33?arch=s390x
 - pkg:deb/debian/sash@3.8-7%2Bb3?arch=amd64
 - pkg:deb/debian/sash@3.8-7%2Bb3?arch=arm64
 - pkg:deb/debian/sash@3.8-7%2Bb3?arch=armel
