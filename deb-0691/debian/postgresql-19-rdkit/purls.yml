@@ -1,1 +1,2 @@
 - pkg:deb/debian/postgresql-19-rdkit@202609.1-4?arch=arm64
+- pkg:deb/debian/postgresql-19-rdkit@202609.1-4?arch=riscv64

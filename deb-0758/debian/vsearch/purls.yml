@@ -16,3 +16,4 @@
 - pkg:deb/debian/vsearch@2.30.4-1?arch=loong64
 - pkg:deb/debian/vsearch@2.30.4-1?arch=ppc64el
 - pkg:deb/debian/vsearch@2.30.4-1?arch=riscv64
+- pkg:deb/debian/vsearch@2.33.0-1%2Bb1?arch=riscv64

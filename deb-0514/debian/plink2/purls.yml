@@ -21,3 +21,4 @@
 - pkg:deb/debian/plink2@2.00~a6.9-250129%2Bdfsg-1%2Bb1?arch=s390x
 - pkg:deb/debian/plink2@2.00~a6.9-250129%2Bdfsg-1%2Bb3?arch=amd64
 - pkg:deb/debian/plink2@2.00~a6.9-250129%2Bdfsg-1%2Bb3?arch=i386
+- pkg:deb/debian/plink2@2.00~a6.9-250129%2Bdfsg-1%2Bb3?arch=riscv64
