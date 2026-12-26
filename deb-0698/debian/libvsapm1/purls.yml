@@ -6,3 +6,4 @@
 - pkg:deb/debian/libvsapm1@0~20240503-2%2Bb1?arch=ppc64el
 - pkg:deb/debian/libvsapm1@0~20240503-2%2Bb1?arch=riscv64
 - pkg:deb/debian/libvsapm1@0~20240503-2%2Bb1?arch=s390x
+- pkg:deb/debian/libvsapm1@0~20260713-1?arch=riscv64

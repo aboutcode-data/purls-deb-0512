@@ -15,3 +15,4 @@
 - pkg:deb/debian/libperformance-test-fixture0d@0.3.1-1%2Bb3?arch=ppc64el
 - pkg:deb/debian/libperformance-test-fixture0d@0.3.1-1%2Bb3?arch=riscv64
 - pkg:deb/debian/libperformance-test-fixture0d@0.3.1-1%2Bb3?arch=s390x
+- pkg:deb/debian/libperformance-test-fixture0d@0.3.1-1%2Bb5?arch=riscv64

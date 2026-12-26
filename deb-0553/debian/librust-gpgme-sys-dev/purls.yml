@@ -23,3 +23,4 @@
 - pkg:deb/debian/librust-gpgme-sys-dev@0.11.0-4?arch=ppc64el
 - pkg:deb/debian/librust-gpgme-sys-dev@0.11.0-4?arch=riscv64
 - pkg:deb/debian/librust-gpgme-sys-dev@0.11.0-4?arch=s390x
+- pkg:deb/debian/librust-gpgme-sys-dev@0.11.0-5?arch=riscv64

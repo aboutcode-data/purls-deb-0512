@@ -32,3 +32,4 @@
 - pkg:deb/debian/ruby-github-linguist@9.8.2%2Bdfsg-1?arch=loong64
 - pkg:deb/debian/ruby-github-linguist@9.8.2%2Bdfsg-1?arch=ppc64el
 - pkg:deb/debian/ruby-github-linguist@9.8.2%2Bdfsg-1?arch=riscv64
+- pkg:deb/debian/ruby-github-linguist@9.8.2%2Bdfsg-2?arch=riscv64
