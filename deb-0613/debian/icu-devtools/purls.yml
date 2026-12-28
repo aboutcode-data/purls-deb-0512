@@ -26,3 +26,4 @@
 - pkg:deb/debian/icu-devtools@78.1-1?arch=ppc64el
 - pkg:deb/debian/icu-devtools@78.1-1?arch=riscv64
 - pkg:deb/debian/icu-devtools@78.1-1?arch=s390x
+- pkg:deb/debian/icu-devtools@79.1-2?arch=s390x

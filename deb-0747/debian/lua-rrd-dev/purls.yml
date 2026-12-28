@@ -39,3 +39,5 @@
 - pkg:deb/debian/lua-rrd-dev@1.9.0-2.1%2Bb4?arch=armhf
 - pkg:deb/debian/lua-rrd-dev@1.9.0-2.1%2Bb4?arch=i386
 - pkg:deb/debian/lua-rrd-dev@1.9.0-2.1%2Bb4?arch=ppc64el
+- pkg:deb/debian/lua-rrd-dev@1.9.0-3?arch=amd64
+- pkg:deb/debian/lua-rrd-dev@1.9.0-3?arch=arm64

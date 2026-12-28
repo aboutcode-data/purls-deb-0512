@@ -4,3 +4,4 @@
 - pkg:deb/debian/gradle@4.4.1-22?arch=all
 - pkg:deb/debian/gradle@4.7-1?arch=all
 - pkg:deb/debian/gradle@4.9-1?arch=all
+- pkg:deb/debian/gradle@6.9.4-1?arch=all
