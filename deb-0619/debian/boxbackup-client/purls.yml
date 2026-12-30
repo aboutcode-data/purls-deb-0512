@@ -26,3 +26,4 @@
 - pkg:deb/debian/boxbackup-client@0.13~~git20231028.g3dd5194%2Bds-5?arch=ppc64el
 - pkg:deb/debian/boxbackup-client@0.13~~git20231028.g3dd5194%2Bds-5?arch=riscv64
 - pkg:deb/debian/boxbackup-client@0.13~~git20231028.g3dd5194%2Bds-5?arch=s390x
+- pkg:deb/debian/boxbackup-client@0.13~~git20231028.g3dd5194%2Bds-7%2Bb1?arch=armhf
