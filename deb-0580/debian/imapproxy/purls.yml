@@ -15,6 +15,7 @@
 - pkg:deb/debian/imapproxy@1.2.8~svn20171105-2%2Bb4?arch=s390x
 - pkg:deb/debian/imapproxy@1.2.8~svn20171105-2%2Bb5?arch=amd64
 - pkg:deb/debian/imapproxy@1.2.8~svn20171105-2%2Bb6?arch=arm64
+- pkg:deb/debian/imapproxy@1.2.8~svn20171105-2.1%2Bb1?arch=riscv64
 - pkg:deb/debian/imapproxy@1.2.8~svn20171105-2.1?arch=amd64
 - pkg:deb/debian/imapproxy@1.2.8~svn20171105-2.1?arch=arm64
 - pkg:deb/debian/imapproxy@1.2.8~svn20171105-2.1?arch=armhf
