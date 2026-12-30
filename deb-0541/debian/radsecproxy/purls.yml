@@ -15,6 +15,7 @@
 - pkg:deb/debian/radsecproxy@1.11.2-1~bpo12%2B1?arch=mipsel
 - pkg:deb/debian/radsecproxy@1.11.2-1~bpo12%2B1?arch=ppc64el
 - pkg:deb/debian/radsecproxy@1.11.2-1~bpo12%2B1?arch=s390x
+- pkg:deb/debian/radsecproxy@1.11.5-1%2Bb1?arch=riscv64
 - pkg:deb/debian/radsecproxy@1.8.2-4?arch=amd64
 - pkg:deb/debian/radsecproxy@1.8.2-4?arch=arm64
 - pkg:deb/debian/radsecproxy@1.8.2-4?arch=armhf

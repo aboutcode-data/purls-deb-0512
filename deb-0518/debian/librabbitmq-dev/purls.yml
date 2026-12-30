@@ -19,3 +19,4 @@
 - pkg:deb/debian/librabbitmq-dev@0.15.0-1?arch=ppc64el
 - pkg:deb/debian/librabbitmq-dev@0.15.0-1?arch=riscv64
 - pkg:deb/debian/librabbitmq-dev@0.15.0-1?arch=s390x
+- pkg:deb/debian/librabbitmq-dev@0.18.2-1%2Bb1?arch=riscv64
