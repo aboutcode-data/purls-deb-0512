@@ -5,6 +5,7 @@
 - pkg:deb/debian/growl-for-linux@0.8.5-10?arch=ppc64el
 - pkg:deb/debian/growl-for-linux@0.8.5-10?arch=riscv64
 - pkg:deb/debian/growl-for-linux@0.8.5-10?arch=s390x
+- pkg:deb/debian/growl-for-linux@0.8.5-11%2Bb1?arch=riscv64
 - pkg:deb/debian/growl-for-linux@0.8.5-8?arch=amd64
 - pkg:deb/debian/growl-for-linux@0.8.5-8?arch=arm64
 - pkg:deb/debian/growl-for-linux@0.8.5-8?arch=armhf

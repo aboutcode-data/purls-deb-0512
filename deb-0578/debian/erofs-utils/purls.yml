@@ -34,3 +34,4 @@
 - pkg:deb/debian/erofs-utils@1.9-3?arch=ppc64el
 - pkg:deb/debian/erofs-utils@1.9-3?arch=riscv64
 - pkg:deb/debian/erofs-utils@1.9-3?arch=s390x
+- pkg:deb/debian/erofs-utils@1.9.4-1%2Bb1?arch=riscv64
