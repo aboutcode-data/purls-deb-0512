@@ -5,3 +5,4 @@
 - pkg:deb/debian/libntirpc15.11@15.11-1?arch=loong64
 - pkg:deb/debian/libntirpc15.11@15.11-1?arch=ppc64el
 - pkg:deb/debian/libntirpc15.11@15.11-1?arch=s390x
+- pkg:deb/debian/libntirpc15.11@15.11-3%2Bb1?arch=riscv64
