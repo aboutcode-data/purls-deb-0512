@@ -8,3 +8,4 @@
 - pkg:deb/debian/php8.6-intl@8.6.1-2%2Bb1?arch=i386
 - pkg:deb/debian/php8.6-intl@8.6.1-2%2Bb1?arch=loong64
 - pkg:deb/debian/php8.6-intl@8.6.1-2%2Bb1?arch=ppc64el
+- pkg:deb/debian/php8.6-intl@8.6.1-2%2Bb1?arch=s390x
