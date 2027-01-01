@@ -27,3 +27,10 @@
 - pkg:deb/debian/libcv-bridge2d@1.16.2%2Bds-4%2Bb1?arch=s390x
 - pkg:deb/debian/libcv-bridge2d@1.16.2%2Bds-4?arch=riscv64
 - pkg:deb/debian/libcv-bridge2d@1.16.2%2Bds-5?arch=loong64
+- pkg:deb/debian/libcv-bridge2d@1.16.2%2Bds-6?arch=amd64
+- pkg:deb/debian/libcv-bridge2d@1.16.2%2Bds-6?arch=arm64
+- pkg:deb/debian/libcv-bridge2d@1.16.2%2Bds-6?arch=armhf
+- pkg:deb/debian/libcv-bridge2d@1.16.2%2Bds-6?arch=i386
+- pkg:deb/debian/libcv-bridge2d@1.16.2%2Bds-6?arch=loong64
+- pkg:deb/debian/libcv-bridge2d@1.16.2%2Bds-6?arch=ppc64el
+- pkg:deb/debian/libcv-bridge2d@1.16.2%2Bds-6?arch=s390x
