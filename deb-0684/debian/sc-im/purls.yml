@@ -13,3 +13,4 @@
 - pkg:deb/debian/sc-im@0.8.5%2Bds-1?arch=ppc64el
 - pkg:deb/debian/sc-im@0.8.5%2Bds-1?arch=riscv64
 - pkg:deb/debian/sc-im@0.8.5%2Bds-1?arch=s390x
+- pkg:deb/debian/sc-im@0.8.6%2Bds-1?arch=riscv64

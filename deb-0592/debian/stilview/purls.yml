@@ -45,3 +45,4 @@
 - pkg:deb/debian/stilview@3.3.0-2?arch=loong64
 - pkg:deb/debian/stilview@3.3.0-2?arch=ppc64el
 - pkg:deb/debian/stilview@3.3.0-2?arch=s390x
+- pkg:deb/debian/stilview@3.4.0-1?arch=riscv64
